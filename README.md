@@ -1,0 +1,1 @@
+[![Simbolo](Simbolo.png)](https://www.exemplo.com)
